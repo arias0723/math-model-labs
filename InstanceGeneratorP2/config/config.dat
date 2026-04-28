@@ -2,12 +2,12 @@
 instancesDirectory = output;
 fileNamePrefix = example;
 fileNameExtension = dat;
-numInstances = 10;
+numInstances = 1;
 
-numCPUs = 10;
+numCPUs = 10000;
 minCapacityPerCPU = 10000;
 maxCapacityPerCPU = 10000;
 
-numTasks = 30;
+numTasks = 10000;
 minResourcesPerTask = 500;
 maxResourcesPerTask = 5000;
